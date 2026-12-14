@@ -1,0 +1,2 @@
+Pokretanje: python -m pip install -r requirements.txt ; python server.py
+Otvori http://127.0.0.1:8000 . Narudžbine i originalne slike čuvaju se u private_orders, van javnih ruta. Za produkciju su potrebni HTTPS, bezbedno skladište, politika privatnosti, ograničenje zahteva, backup, administracija i definisanje dostave/plaćanja. Instagram fotografije nisu dostupne; ilustracija i raspored nisu potvrđeni kao fizički proizvod. HTML može da se otvori direktno radi pregleda, ali slanje zahteva server.
